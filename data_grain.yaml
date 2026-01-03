@@ -1,0 +1,7 @@
+path: A:\toor_dal_holes_detection
+train: A:\toor_dal_holes_detection\images\train
+val: A:\toor_dal_holes_detection\images\val
+
+nc: 1
+names: ['holes']
+task: ['segment']

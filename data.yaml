@@ -1,0 +1,7 @@
+path: A:\toor_dal_holes_detection_new.zip\toor_dal_holes_detection # dataset root dir
+train: A:\toor_dal_holes_detection_new.zip\toor_dal_holes_detection\images\train # train images (relative to 'path')
+val: A:\toor_dal_holes_detection_new.zip\toor_dal_holes_detection\images\val # val images (relative to 'path')
+
+# Classes
+names:
+ 0: mullaned_hole
